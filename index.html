@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Learn to make Telugu explainer videos with AI. Course by Prasanth Kumar, ₹199.">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Telugu Explainer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Noto+Sans+Telugu:wght@500;700;800&display=swap">
+<style>
+/* Layout: dark studio page — top ticker, pill nav, split hero (headline + reel), then full-width bands, sticky booking bar at the bottom */
+:root{
+  --bg:#0d0c0b; --surface:#181614; --surface-2:#221f1c; --line:#2e2a26;
+  --fg:#f5f1ec; --muted:#a39b92; --accent:#ff5a1f; --accent-2:#ff8a3d; --gold:#ffc24a;
+  --display:"Bricolage Grotesque","Noto Sans Telugu",system-ui,sans-serif;
+  --body:"Inter","Noto Sans Telugu",system-ui,sans-serif;
+  --telugu:"Noto Sans Telugu","Bricolage Grotesque",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --r:18px; --max:1180px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;letter-spacing:-.02em}
+p{margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--line);background:transparent;color:var(--fg);cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.btn-hot{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn-light{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+section{padding-block:56px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(26px,3.4vw,36px);margin-top:6px}
+.link-more{font-size:14px;color:var(--muted);font-weight:500}
+.link-more:hover{color:var(--fg)}
+
+/* ticker */
+.ticker{background:linear-gradient(90deg,#c2410c,var(--accent),#c2410c);color:#fff;font-size:13px;font-weight:600;text-align:center;padding-block:8px}
+.ticker a{text-decoration:underline;text-underline-offset:3px;margin-left:8px}
+
+/* nav */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding-block:12px}
+.logo{font-family:var(--display);font-weight:800;font-size:19px;display:flex;align-items:center;gap:8px}
+.logo b{color:var(--accent)}
+.logo .te{font-family:var(--telugu);font-size:15px;background:var(--accent);color:#fff;border-radius:8px;padding:0 7px;line-height:28px}
+.nav ul{display:flex;gap:6px;list-style:none;margin:0 auto;padding:0}
+.nav ul a{display:block;padding:7px 14px;border-radius:999px;background:var(--surface);font-size:13px;color:var(--muted)}
+.nav ul a:hover{color:var(--fg);background:var(--surface-2)}
+.nav .btn{padding:9px 16px;font-size:14px}
+@media (max-width:860px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 500px at 15% 110%,rgba(255,90,31,.28),transparent 60%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center;padding-block:64px 72px}
+.hero h1{font-size:clamp(46px,7.4vw,92px);line-height:.95;font-weight:800;margin-top:16px}
+.hero h1 .dot{color:var(--accent)}
+.hero .lede{max-width:52ch;color:var(--muted);font-size:18px;margin-top:22px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.reel{position:relative;aspect-ratio:9/16;width:100%;max-width:380px;justify-self:center;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#120a05;box-shadow:0 30px 80px -30px rgba(255,90,31,.5)}
+.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.reel .tag{position:absolute;top:14px;left:14px;font-family:var(--mono);font-size:11px;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:999px;letter-spacing:.06em;z-index:2}
+.sound{position:absolute;right:12px;bottom:12px;z-index:5;font:600 12px var(--body);padding:8px 12px;border-radius:999px;border:0;background:rgba(0,0,0,.6);color:#fff;cursor:pointer;backdrop-filter:blur(6px)}
+.sound[aria-pressed="true"]{background:var(--accent)}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:36px}.reel{max-width:320px}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:26px 8px;text-align:center;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0}
+.stats b{display:block;font-family:var(--display);font-size:clamp(30px,4vw,44px);font-weight:800;font-variant-numeric:tabular-nums}
+.stats span{color:var(--muted);font-size:14px}
+@media (max-width:600px){.stats{grid-template-columns:repeat(2,1fr)}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}}
+
+/* guides carousel */
+.arrows{display:flex;gap:8px}
+.arrows button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--fg);font-size:18px;cursor:pointer}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+@media (min-width:900px){.rail{grid-auto-columns:calc((100% - 48px)/4)}}
+.guide{scroll-snap-align:start;min-width:0}
+.guide .cover{aspect-ratio:4/5;border-radius:var(--r);padding:18px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+.guide .cover h3{font-size:24px;line-height:1.05;color:#fff}
+.guide .cover .te{font-family:var(--telugu);font-weight:800;font-size:44px;color:rgba(255,255,255,.9);line-height:1.1}
+.guide .cover::after{content:"";position:absolute;right:-30px;bottom:-30px;width:140px;height:140px;border-radius:50%;background:rgba(255,255,255,.12)}
+.guide p{margin-top:10px;font-weight:600;font-size:15px}
+.guide small{color:var(--muted);font-size:13px}
+.guide s{color:var(--muted);margin-left:4px}
+
+/* learn */
+.feature{border-radius:26px;background:linear-gradient(135deg,#ff6a2a,#e2430f 60%,#b8320a);padding:clamp(22px,4vw,44px);display:grid;grid-template-columns:1.3fr .8fr;gap:28px;align-items:center;color:#fff}
+.feature .pill{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.22);padding:6px 12px;border-radius:999px}
+.feature h3{font-size:clamp(30px,4.6vw,52px);line-height:1;margin-top:16px}
+.feature .sub{opacity:.9;margin-top:10px;font-size:17px}
+.feature ul{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px 20px}
+.feature li{display:flex;gap:10px;font-size:15px}
+.feature li::before{content:"✓";flex:none;width:20px;height:20px;border-radius:50%;background:#fff;color:var(--accent);font-size:12px;font-weight:800;display:grid;place-items:center;margin-top:2px}
+.price-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:24px}
+.price-row b{font-family:var(--display);font-size:44px}
+.price-row span{opacity:.85;font-size:14px}
+.feature .ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.feature .btn{border-color:rgba(255,255,255,.6);color:#fff}
+.feature .btn-light{background:#fff;color:#1a0f00;border-color:#fff}
+.portrait{aspect-ratio:3/4;max-width:100%;border-radius:20px;background:rgba(0,0,0,.18);border:2px dashed rgba(255,255,255,.45);display:grid;place-items:center;text-align:center;padding:16px}
+.portrait b{font-family:var(--display);font-size:56px;display:block}
+.portrait small{opacity:.85}
+@media (max-width:820px){.feature{grid-template-columns:1fr}.portrait{display:none}.feature ul{grid-template-columns:1fr}}
+.course{margin-top:16px;border-radius:22px;background:var(--surface);border:1px solid var(--line);padding:24px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.course > div{min-width:0;flex:1 1 300px}
+.course h3{font-size:24px;margin-top:4px}
+.course p{color:var(--muted);font-size:14px;margin-top:6px}
+.course .right{display:flex;gap:16px;align-items:center;flex:0 0 auto}
+.course .right b{font-family:var(--display);font-size:32px}
+.doubt{margin-top:16px;display:block;text-align:center;border-radius:999px;background:var(--surface);border:1px solid var(--line);padding:13px;font-size:14px;color:var(--muted)}
+.doubt:hover{color:var(--fg)}
+
+/* styles grid */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:900px){.grid4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:460px){.grid4{grid-template-columns:1fr}}
+.style{border-radius:var(--r);background:var(--surface);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.style .thumb{position:relative;display:block;width:100%;aspect-ratio:9/16;max-width:100%;background:#000;border:0;padding:0;cursor:pointer;overflow:hidden}
+.style .thumb video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.style .thumb .te-tag{position:absolute;left:10px;top:10px;z-index:2;font-family:var(--telugu);font-weight:800;font-size:15px;background:var(--accent);color:#fff;padding:2px 10px;border-radius:8px}
+.style .thumb .mute{position:absolute;right:10px;bottom:10px;z-index:2;font:600 11px var(--body);background:rgba(0,0,0,.6);color:#fff;padding:5px 9px;border-radius:999px}
+.style .thumb[aria-pressed="true"] .mute{background:var(--accent)}
+.style .meta{padding:14px;display:flex;flex-direction:column;gap:10px;flex:1}
+.style h3{font-family:var(--body);font-size:15px;font-weight:600;letter-spacing:0}
+.style code{font-family:var(--mono);font-size:12px;color:var(--gold)}
+.copy{margin-top:auto;align-self:start;font:600 13px var(--body);padding:8px 14px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);color:var(--fg);cursor:pointer}
+.copy.done{background:var(--accent);border-color:var(--accent)}
+
+/* before / after */
+.ba-layout{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:40px;align-items:center}
+@media (max-width:760px){.ba-layout{grid-template-columns:1fr;gap:24px}}
+.ba{position:relative;aspect-ratio:9/16;width:100%;max-width:400px;margin-inline:auto;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#000;user-select:none;touch-action:pan-y}
+.ba video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ba video.after{clip-path:inset(0 0 0 var(--pos,50%))}
+.ba .lbl{position:absolute;top:12px;font:600 11px var(--mono);letter-spacing:.1em;padding:4px 9px;border-radius:6px;z-index:2}
+.ba-copy h3{font-size:clamp(24px,3vw,32px)}
+.ba-copy p{color:var(--muted);margin-top:12px;max-width:52ch}
+.ba-copy ol{margin:18px 0 0;padding-left:20px;display:grid;gap:8px;color:var(--fg)}
+.ba-copy ol span{color:var(--muted)}
+.hint{margin-top:18px;font-family:var(--mono);font-size:12px;color:var(--gold);letter-spacing:.06em}
+/* reels */
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:820px){.reels{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.reels{grid-template-columns:1fr}}
+.reel-card{min-width:0}
+.reel-card video{width:100%;max-width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:var(--r);border:1px solid var(--line);background:#000;display:block}
+.reel-card h3{font-family:var(--body);font-size:16px;font-weight:600;letter-spacing:0;margin-top:12px}
+.reel-card p{color:var(--muted);font-size:14px;margin-top:4px}
+.reel-card .te{font-family:var(--telugu)}
+.ba .lbl.l{left:12px;background:rgba(0,0,0,.55);color:#fff}
+.ba .lbl.r{right:12px;background:var(--gold);color:#1a0f00}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;background:#fff;z-index:2;pointer-events:none}
+.ba .handle::after{content:"⇆";position:absolute;top:50%;left:50%;translate:-50% -50%;width:36px;height:36px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;font-size:16px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:3;margin:0}
+.ba-cap{margin-top:10px;font-size:14px;color:var(--muted)}
+.ba-cap b{color:var(--fg)}
+
+/* faq */
+.faq{display:grid;gap:10px;max-width:820px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:0 20px}
+.faq summary{list-style:none;cursor:pointer;padding-block:18px;font-weight:600;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:22px;line-height:1;transition:rotate .2s}
+.faq details[open] summary::after{rotate:45deg}
+.faq details p{color:var(--muted);padding-bottom:18px;max-width:65ch}
+
+/* done for you */
+.dfy{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media (max-width:700px){.dfy{grid-template-columns:1fr}}
+.dfy article{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.dfy h3{font-size:26px}
+.dfy p{color:var(--muted)}
+.dfy small{font-family:var(--mono);font-size:12px;color:var(--gold)}
+.dfy .btn{align-self:start;margin-top:6px}
+
+.contact{border-radius:26px;background:var(--surface);border:1px solid var(--line);padding:clamp(22px,4vw,44px);display:grid;gap:14px}
+.contact h2{font-size:clamp(30px,4.6vw,48px)}
+.contact > p{color:var(--muted);max-width:60ch}
+.mail-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:6px}
+.mail{font-family:var(--display);font-weight:700;font-size:clamp(20px,3.4vw,32px);color:var(--gold);user-select:all;overflow-wrap:anywhere;min-width:0;margin-right:8px}
+.mail-note{font-size:13px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-block:36px 140px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{color:var(--fg)}
+
+/* sticky booking bar */
+.book{position:fixed;left:50%;translate:-50% 0;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:20;width:min(620px,calc(100% - 24px));background:rgba(24,22,20,.92);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:18px;padding:10px 10px 10px 12px;display:flex;align-items:center;gap:12px;box-shadow:0 20px 50px -10px rgba(0,0,0,.7)}
+.book .av{flex:none;width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--accent-2),var(--accent));display:grid;place-items:center;font-family:var(--display);font-weight:800;color:#fff}
+.book div{min-width:0;flex:1}
+.book b{display:block;font-size:15px}
+.book small{display:block;color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.book .btn{padding:11px 18px;font-size:14px;flex:none}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+
+<div class="ticker">Telugu Explainer AI Course is now live <a href="#learn">Watch lesson 01 free →</a></div>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="te">తె</span>telugu<b>.</b>explainer</a>
+    <ul>
+      <li><a href="#learn">Course</a></li>
+      <li><a href="#styles">Styles</a></li>
+      <li><a href="#before-after">Before / After</a></li>
+      <li><a href="#videos">Videos</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#done-for-you">Done for you</a></li>
+    </ul>
+    <a class="btn btn-light" href="#learn">Get the course</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Telugu explainer videos · made by talking to AI</div>
+      <h1>Learn it from Prasanth<span class="dot">.</span></h1>
+      <p class="lede">Every explainer on my Instagram was made by talking to Claude. No coding and no heavy editing software. I teach you the whole process step by step, fully in Telugu.</p>
+      <div class="ctas">
+        <a class="btn btn-hot" href="#learn">Watch lessons 01 &amp; 02 free</a>
+        <a class="btn" href="https://wa.me/919032433496?text=Hi%20Harsha%2C%20I%20want%20to%20buy%20the%20%E2%82%B9199%20course" target="_blank" rel="noopener">Get the course · ₹199</a>
+      </div>
+    </div>
+    <div class="reel">
+      <video id="heroVid" src="videos/ticket.mp4" poster="videos/ticket-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Platform ticket explainer reel by Prasanth"></video>
+      <span class="tag">● REEL · Platform ticket fine</span>
+      <button class="sound" type="button" data-target="heroVid" aria-pressed="false">🔇 Sound off</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div><b>5</b><span>lessons</span></div>
+    <div><b>30</b><span>templates</span></div>
+    <div><b>50</b><span>free prompts</span></div>
+    <div><b>500+</b><span>community</span></div>
+  </div>
+</div>
+
+<section id="learn">
+  <div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">One course, everything included</div><h2>Learn with me</h2></div></div>
+    <div class="feature">
+      <div>
+        <span class="pill">Learn at your own pace · in Telugu</span>
+        <h3>Telugu Explainer AI Course</h3>
+        <p class="sub">Make reels like the ones on this page, start to finish.</p>
+        <ul>
+          <li>5 video lessons in Telugu</li>
+          <li>Script and voiceover with AI</li>
+          <li>3D and cartoon scenes from prompts</li>
+          <li>Word-by-word Telugu captions</li>
+          <li>Lifetime access to every lesson</li>
+          <li>30 templates and 50 prompts</li>
+        </ul>
+        <div class="price-row"><b>₹199</b><span>one-time payment · lifetime access</span></div>
+        <div class="ctas"><a class="btn btn-light" href="https://wa.me/919032433496?text=Hi%20Harsha%2C%20I%20want%20to%20buy%20the%20%E2%82%B9199%20course" target="_blank" rel="noopener">Buy on WhatsApp</a><a class="btn" href="#faq">Questions</a></div>
+      </div>
+      <div class="portrait" aria-label="Photo placeholder"><div><b>₹199</b><small>Full course</small></div></div>
+    </div>
+    <a class="doubt" href="https://wa.me/919032433496?text=Hi%20Prasanth%2C%20I%20have%20a%20question%20about%20the%20course" target="_blank" rel="noopener">Have a doubt? Message Prasanth on WhatsApp</a>
+  </div>
+</section>
+
+<section id="styles">
+  <div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">Each style comes with a free prompt</div><h2>Pick a style, copy the prompt</h2></div><a class="link-more" href="#styles">Show all</a></div>
+    <div class="grid4">
+      <article class="style"><button class="thumb" type="button" aria-pressed="false" aria-label="Play sound for the Hyderabad history reel"><video src="videos/history.mp4" poster="videos/history-poster.jpg" muted loop playsinline preload="metadata"></video><span class="te-tag">చరిత్ర</span><span class="mute">🔇 Tap for sound</span></button><div class="meta"><h3>3D history story</h3><code>/history-3d</code><button class="copy" type="button" data-prompt="Make a 90-second vertical Telugu history explainer in low-poly 3D. Old Hyderabad hills and fort, a narrator character in a turban, slow camera moves, night sky transitions, word-by-word Telugu captions with one highlighted word.">Copy prompt</button></div></article>
+      <article class="style"><button class="thumb" type="button" aria-pressed="false" aria-label="Play sound for the farmer reel"><video src="videos/farmer.mp4" poster="videos/farmer-poster.jpg" muted loop playsinline preload="metadata"></video><span class="te-tag">రైతు</span><span class="mute">🔇 Tap for sound</span></button><div class="meta"><h3>3D village story</h3><code>/village-story</code><button class="copy" type="button" data-prompt="Make a 60-second vertical Telugu village story in low-poly 3D. A farmer's field at night, elephants arriving, a clever idea with bees that saves the crop, warm narration, Telugu captions with emoji callouts.">Copy prompt</button></div></article>
+      <article class="style"><button class="thumb" type="button" aria-pressed="false" aria-label="Play sound for the British history comedy reel"><video src="videos/british.mp4" poster="videos/british-poster.jpg" muted loop playsinline preload="metadata"></video><span class="te-tag">బ్రిటిష్</span><span class="mute">🔇 Tap for sound</span></button><div class="meta"><h3>Cartoon history comedy</h3><code>/history-comedy</code><button class="copy" type="button" data-prompt="Make a 60-second vertical Telugu cartoon history comedy. Simple round-head characters, a British officer with a pith helmet, a village plan that backfires, punchy Telugu dialogue, yellow highlighted captions.">Copy prompt</button></div></article>
+      <article class="style"><button class="thumb" type="button" aria-pressed="false" aria-label="Play sound for the phone safety reel"><video src="videos/phone-safety.mp4" poster="videos/phone-safety-poster.jpg" muted loop playsinline preload="metadata"></video><span class="te-tag">ఫోన్</span><span class="mute">🔇 Tap for sound</span></button><div class="meta"><h3>Phone safety explainer</h3><code>/tech-safety</code><button class="copy" type="button" data-prompt="Make a 60-second vertical Telugu tech safety explainer. Cartoon story of a stolen phone, show the Sanchar Saathi website step by step and the *#06# IMEI code, police catching the thief, clear Telugu captions.">Copy prompt</button></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="before-after">
+  <div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">Drag the slider: plain video → captioned reel</div><h2>Before and after</h2></div></div>
+    <div class="ba-layout">
+      <div class="ba" id="ba" style="--pos:50%">
+        <video class="before" id="baBefore" src="videos/steps-before.mp4" poster="videos/steps-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+        <video class="after" id="baAfter" src="videos/steps-after.mp4" poster="videos/steps-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="18 steps reel with Telugu captions"></video>
+        <span class="lbl l">BEFORE</span><span class="lbl r">AFTER</span><span class="handle"></span>
+        <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Compare the 18 steps reel without and with captions">
+        <button class="sound" type="button" data-target="baAfter" aria-pressed="false">🔇 Sound off</button>
+      </div>
+      <div class="ba-copy">
+        <div class="eyebrow">18 మెట్లు · the 18 holy steps</div>
+        <h3>Same video. Captions make people stay.</h3>
+        <p>The left side is the finished 3D animation with no text. The right side adds bold Telugu captions synced to every word of the voiceover. Most people watch reels with the sound off, so the captions do the talking.</p>
+        <ol>
+          <li>Script and voiceover in Telugu <span>· Claude writes, I record</span></li>
+          <li>3D scenes for each step <span>· Blender, driven by prompts</span></li>
+          <li>Word-by-word Telugu captions <span>· one prompt, auto-timed</span></li>
+        </ol>
+        <p class="hint">⇆ Drag across the video to compare</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="videos">
+  <div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">Every frame made by talking to AI</div><h2>Made by me</h2></div><a class="link-more" href="https://instagram.com/" target="_blank" rel="noopener">More on Instagram</a></div>
+    <div class="reels">
+      <article class="reel-card"><video src="videos/steps-after.mp4" poster="videos/steps-poster.jpg" controls playsinline preload="none"></video><h3><span class="te">18 మెట్లు</span> · The 18 holy steps</h3><p>3D mythology explainer</p></article>
+      <article class="reel-card"><video src="videos/ticket.mp4" poster="videos/ticket-poster.jpg" controls playsinline preload="none"></video><h3>Platform ticket fine</h3><p>Cartoon story explainer</p></article>
+      <article class="reel-card"><video src="videos/phone.mp4" poster="videos/phone-poster.jpg" controls playsinline preload="none"></video><h3>Phone fell in water?</h3><p>Everyday tips explainer</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">Questions</div><h2>Before you join</h2></div></div>
+    <div class="faq">
+      <details><summary>Do I need to know coding?</summary><p>No. You only type instructions in plain language. I show you exactly what to type in each lesson.</p></details>
+      <details><summary>What do I need to start?</summary><p>A laptop, an internet connection and a Claude account. A phone mic is enough for voiceover.</p></details>
+      <details><summary>What language is the course in?</summary><p>Every lesson is in Telugu, with English terms where the tools use them.</p></details>
+      <details><summary>How do I get access after paying?</summary><p>You get a WhatsApp message within a few hours with the lessons, templates and community invite.</p></details>
+      <details><summary>Can I earn from this?</summary><p>Yes. Many creators grow a page and then take paid work making explainers for brands and other creators. Results depend on how consistently you post.</p></details>
+      <details><summary>What do I get for ₹199?</summary><p>All 5 lessons, 30 templates and 50 prompts. You pay once and keep access.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="done-for-you">
+  <div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">Don't want to make it yourself?</div><h2>Done for you</h2></div></div>
+    <div class="dfy">
+      <article><h3>Explainer Reel</h3><p>Your topic turned into a finished Telugu explainer: script, voiceover, visuals and captions.</p><small>Just tell us your idea · Delivered within 2 days</small><a class="btn btn-hot" href="https://wa.me/919032433496?text=Hi%20Prasanth%2C%20I%20want%20a%20quote%20for%20a%20done-for-you%20video" target="_blank" rel="noopener">Ask for a quote</a></article>
+      <article><h3>Brand Explainer</h3><p>Your product or business explained in a 60-second Telugu reel that people actually watch to the end.</p><small>Send your brief · Delivered within 3 days</small><a class="btn btn-hot" href="https://wa.me/919032433496?text=Hi%20Prasanth%2C%20I%20want%20a%20quote%20for%20a%20done-for-you%20video" target="_blank" rel="noopener">Ask for a quote</a></article>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div class="eyebrow">Buy the course · ask a doubt · get a quote</div>
+      <h2>Message me on WhatsApp</h2>
+      <p>Send a WhatsApp message with what you want. I reply within a few hours with payment details for the ₹199 course, or a quote for your video. Messages only, please, no calls.</p>
+      <div class="mail-row">
+        <span class="mail" id="mailAddr">+91 90324 33496</span>
+        <a class="btn btn-hot" href="https://wa.me/919032433496?text=Hi%20Harsha%2C%20I%20want%20to%20buy%20the%20%E2%82%B9199%20course" target="_blank" rel="noopener">Message on WhatsApp</a>
+        <button class="btn" type="button" id="copyMail">Copy number</button>
+      </div>
+      <p class="mail-note" id="mailNote">Tip: write "Course ₹199" or "Quote" in your message.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>Telugu Explainer</b> by Prasanth Kumar</p>
+    <p>WhatsApp (messages only): <b>+91 90324 33496</b> · Instagram: <b>@telugu_explainer</b></p>
+  </div>
+</footer>
+
+<div class="book" role="complementary" aria-label="Buy the course">
+  <span class="av">PK</span>
+  <div><b>Telugu Explainer AI Course · ₹199</b><small>5 lessons in Telugu · templates and prompts included</small></div>
+  <a class="btn btn-hot" href="https://wa.me/919032433496?text=Hi%20Harsha%2C%20I%20want%20to%20buy%20the%20%E2%82%B9199%20course" target="_blank" rel="noopener">Buy now</a>
+</div>
+
+<script>
+(function(){
+
+  document.querySelectorAll('.ba input').forEach(function(inp){
+    inp.addEventListener('input',function(){inp.parentElement.style.setProperty('--pos',inp.value+'%')});
+  });
+
+  // copy email
+  var cm=document.getElementById('copyMail'),note=document.getElementById('mailNote');
+  cm.addEventListener('click',function(){
+    function ok(){cm.textContent='Copied';note.textContent='Number copied. Paste it into WhatsApp to send a message.';setTimeout(function(){cm.textContent='Copy number'},1800)}
+    function fallback(){var r=document.createRange();r.selectNodeContents(document.getElementById('mailAddr'));var s=getSelection();s.removeAllRanges();s.addRange(r);note.textContent='Number selected. Press Ctrl+C (or long-press and Copy) to copy it.'}
+    try{navigator.clipboard.writeText('+919032433496').then(ok,fallback)}catch(e){fallback()}
+  });
+
+  // keep the before video locked to the after video
+  var A=document.getElementById('baAfter'),B=document.getElementById('baBefore');
+  function sync(){if(Math.abs(B.currentTime-A.currentTime)>0.12){try{B.currentTime=A.currentTime}catch(e){}}}
+  A.addEventListener('play',function(){sync();B.play().catch(function(){})});
+  A.addEventListener('pause',function(){B.pause()});
+  A.addEventListener('seeked',sync);
+  A.addEventListener('timeupdate',sync);
+
+  // sound toggles (browsers only allow sound after a tap)
+  document.querySelectorAll('.sound').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var v=document.getElementById(btn.getAttribute('data-target'));
+      var on=v.muted;
+      document.querySelectorAll('video').forEach(function(o){if(o!==v&&!o.controls){o.muted=true}});
+      document.querySelectorAll('.sound').forEach(function(b){b.setAttribute('aria-pressed','false');b.textContent='🔇 Sound off'});
+      v.muted=!on;
+      if(on){v.play().catch(function(){});btn.setAttribute('aria-pressed','true');btn.textContent='🔊 Sound on'}
+    });
+  });
+
+  // style cards: play while on screen, tap for sound
+  var thumbs=document.querySelectorAll('.style .thumb');
+  function muteThumbs(except){thumbs.forEach(function(t){if(t===except)return;t.querySelector('video').muted=true;t.setAttribute('aria-pressed','false');t.querySelector('.mute').textContent='🔇 Tap for sound'})}
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target.querySelector('video');if(e.isIntersecting){v.play().catch(function(){})}else{v.pause()}})},{threshold:0.35});
+    thumbs.forEach(function(t){io.observe(t)});
+  }
+  thumbs.forEach(function(t){
+    t.addEventListener('click',function(){
+      var v=t.querySelector('video'),on=v.muted;
+      muteThumbs(t);
+      document.querySelectorAll('.sound').forEach(function(b){document.getElementById(b.getAttribute('data-target')).muted=true;b.setAttribute('aria-pressed','false');b.textContent='🔇 Sound off'});
+      document.querySelectorAll('.reel-card video').forEach(function(o){o.pause()});
+      v.muted=!on;
+      if(on){v.play().catch(function(){});t.setAttribute('aria-pressed','true');t.querySelector('.mute').textContent='🔊 Sound on'}
+    });
+  });
+  document.querySelectorAll('.sound').forEach(function(b){b.addEventListener('click',function(){muteThumbs(null)})});
+
+  // only one reel with sound at a time
+  document.querySelectorAll('.reel-card video').forEach(function(v){
+    v.addEventListener('play',function(){
+      document.querySelectorAll('.reel-card video').forEach(function(o){if(o!==v)o.pause()});
+      document.querySelectorAll('.sound').forEach(function(b){var t=document.getElementById(b.getAttribute('data-target'));t.muted=true;b.setAttribute('aria-pressed','false');b.textContent='🔇 Sound off'});
+    });
+  });
+
+  document.querySelectorAll('.copy').forEach(function(b){
+    b.addEventListener('click',function(){
+      var t=b.getAttribute('data-prompt');
+      function ok(){b.textContent='Copied';b.classList.add('done');setTimeout(function(){b.textContent='Copy prompt';b.classList.remove('done')},1600)}
+      function fallback(){var c=b.parentElement.querySelector('code');var r=document.createRange();r.selectNodeContents(c);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Select failed, press Ctrl+C'}
+      try{navigator.clipboard.writeText(t).then(ok,fallback)}catch(e){fallback()}
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
